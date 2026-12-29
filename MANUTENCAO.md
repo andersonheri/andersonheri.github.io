@@ -11,6 +11,9 @@ Guia de operação para o site pessoal acadêmico hospedado no GitHub Pages.
 - **Arquivos principais:**
   - `index.html` — a página em si. HTML puro, sem dependências externas (sem CDN, sem fontes remotas, sem scripts).
   - `CNAME` — contém exatamente `ahenriquecp.com`. **Não apagar.** Se apagar, o custom domain some das configurações do Pages e o site volta a responder só em `andersonheri.github.io`.
+  - `en/index.html` — a versão em inglês. Toda mudança de conteúdo vai nas duas.
+  - `assets/site.css` e `assets/site.js` — aparência e interação, usados pelas duas versões. A política de segurança (CSP) bloqueia `style="..."` e `<script>` dentro do HTML: ponha estilos e scripts nesses arquivos.
+  - `_config.yml` — lista os arquivos internos que não vão para o site. Arquivo interno novo na raiz entra nessa lista.
   - `MANUTENCAO.md` — este arquivo.
 
 ## Editar o site

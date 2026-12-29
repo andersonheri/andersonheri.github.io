@@ -1,0 +1,16 @@
+# Arquivos internos do repositório que não devem ser servidos em ahenriquecp.com
+exclude:
+  - 9-vers
+  - hooks
+  - tools
+  - setup.sh
+  - setup.ps1
+  - AGENTS.md
+  - CLAUDE.md
+  - GUIDANCE.md
+  - MANUTENCAO.md
+  - NEWS.md
+  - README.md
+  - TODO.md
+  - assets/cv_en.tex
+  - assets/cv_pt.tex
