@@ -3,6 +3,18 @@
 > Entrada mais recente no topo.
 > **Convenção de timestamp**: Todas as datas em cabeçalhos (## YYYY-MM-DD HH:MM) e no campo Data/Hora dos metadados DEVEM incluir hora e minuto no fuso local. Nunca use datas isoladas.
 
+## 2026-12-29 18:04 — Design "Frase" adotado no site (PT e EN)
+
+- **Design**: escolhido pelo autor entre três alternativas. A abertura é uma frase sobre os 172 planos de governo que o visitante altera por região e critério; substitui o painel de botões da proposta anterior.
+- **Aparência**: verde-escuro e verde-claro, fonte Figtree (local); página 404 e ícone nas mesmas cores. A Public Sans fica no repositório, sem uso e fora do site publicado.
+- **Conteúdo**: seção "Sobre", com a foto, sobe para logo depois da abertura; "Novidades" vem depois das publicações. Workshop do SICSS-Brazil (julho de 2026) passa para o passado.
+
+**Metadados de Execução**:
+- **Data/Hora**: 2026-12-29 18:04 (Horário Local)
+- **Agente**: Claude / Opus 5.6 / Claude Code
+- **Mensagem do Commit**: "Adota o design Frase no site PT e EN"
+- **Arquivos afetados**: index.html, en/index.html, 404.html, assets/site.css, assets/site.js, assets/font/figtree.woff2, assets/font/OFL-figtree.txt, _config.yml
+
 ## 2026-12-29 17:53 — Correção de vínculos e competências nos CVs
 
 - **Vínculos**: anos de entrada confirmados pelo autor: INCT-QualiGov 2025, Polikt 2023, CPL 2022 (REPSAL 2026 e UFPE 2013 mantidos).

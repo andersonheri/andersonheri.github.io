@@ -5,20 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="theme-color" content="#0f3440">
+<meta name="theme-color" content="#0d4a30">
 <title>Anderson Henrique · Ciência Política</title>
 <meta name="description" content="Anderson Henrique, pesquisador de pós-doutorado em Ciência Política no CEM/USP. Federalismo, políticas públicas, capacidade estatal, gestão de risco e desastres.">
 <meta name="author" content="Anderson Henrique">
 <link rel="canonical" href="https://ahenriquecp.com/">
 <link rel="alternate" hreflang="pt-br" href="https://ahenriquecp.com/">
 <link rel="alternate" hreflang="en" href="https://ahenriquecp.com/en/">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%237a1e1e'/%3E%3Ctext x='50' y='68' font-family='Georgia,serif' font-size='58' font-weight='700' fill='%23fbfaf7' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230d4a30'/%3E%3Ctext x='50' y='68' font-family='Georgia,serif' font-size='58' font-weight='700' fill='%23fbfaf7' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
 <meta property="og:title" content="Anderson Henrique · Ciência Política">
 <meta property="og:description" content="Pesquisador de pós-doutorado no CEM/USP. Federalismo, capacidade estatal, gestão de risco e desastres.">
 <meta property="og:url" content="https://ahenriquecp.com/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://ahenriquecp.com/assets/foto.jpg">
-<link rel="preload" href="/assets/font/public-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/font/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js"></script>
 </head>
@@ -28,127 +28,35 @@
   <a class="brand" href="#top" translate="no">Anderson Henrique</a>
   <button type="button" class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav" aria-label="Principal">
-    <a href="#planos">Planos 2026</a><a href="#pesquisa">Pesquisa</a><a href="#publicacoes">Publicações</a><a href="#dados">Dados</a><a href="#docencia">Ensino</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a>
+    <a href="#planos">Planos 2026</a><a href="#sobre">Sobre</a><a href="#pesquisa">Pesquisa</a><a href="#publicacoes">Publicações</a><a href="#dados">Dados</a><a href="#docencia">Ensino</a><a href="#contato">Contato</a>
     <a href="/en/" hreflang="en" lang="en">English</a>
     <button type="button" class="theme" aria-pressed="false">Tema escuro</button>
   </nav>
 </header>
 <main id="main">
-<section class="hero" id="top">
-  <div>
-    <h1 translate="no">Anderson Henrique</h1>
-    <p class="lead">Estudo como o Estado brasileiro responde ao imprevisto: federalismo, capacidade estatal e a política das transferências de emergência.</p>
-    <p>Cientista político. Pós-doutorado no Centro de Estudos da Metrópole (CEM/USP).</p>
-    <p class="acts"><a class="btn" href="#publicacoes">Ver publicações</a><a class="btn alt" href="/assets/cv_pt.pdf" download>Baixar CV (PDF)</a></p>
+<section class="open" id="top">
+  <h1><span translate="no">Anderson Henrique</span> estuda como o Estado brasileiro responde ao imprevisto.</h1>
+  <div id="planos">
+    <p class="say">Nos planos de governo de 2026, dos <span id="total">172</span> candidatos a governador <select id="region" aria-label="Região" autocomplete="off"><option value="">do Brasil</option><option value="0">do Centro-Oeste</option><option value="1">do Nordeste</option><option value="2">do Norte</option><option value="3">do Sudeste</option><option value="4">do Sul</option></select>, <strong id="n">128</strong> <span class="nw"><select id="level" aria-label="Critério" autocomplete="off"><option value="1">têm plano registrado</option><option value="3" selected>mencionam risco ou desastre</option><option value="4">propõem ação concreta</option><option value="5">dão meta, prazo ou orçamento</option></select>.</span></p>
+    <p class="vh" id="out" role="status">128 de 172 candidatos do Brasil (74,4%) mencionam risco ou desastre.</p>
+    <div class="dots" aria-hidden="true"><i data-l="5" data-r="1" class="on"></i><i data-l="5" data-r="1" class="on"></i><i data-l="5" data-r="3" class="on"></i><i data-l="5" data-r="3" class="on"></i><i data-l="4" data-r="0" class="on"></i><i data-l="4" data-r="0" class="on"></i><i data-l="4" data-r="0" class="on"></i><i data-l="4" data-r="0" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="3" class="on"></i><i data-l="4" data-r="3" class="on"></i><i data-l="4" data-r="3" class="on"></i><i data-l="4" data-r="3" class="on"></i><i data-l="4" data-r="3" class="on"></i><i data-l="4" data-r="3" class="on"></i><i data-l="4" data-r="3" class="on"></i><i data-l="4" data-r="3" class="on"></i><i data-l="4" data-r="3" class="on"></i><i data-l="4" data-r="3" class="on"></i><i data-l="4" data-r="4" class="on"></i><i data-l="4" data-r="4" class="on"></i><i data-l="4" data-r="4" class="on"></i><i data-l="4" data-r="4" class="on"></i><i data-l="4" data-r="4" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="3" class="on"></i><i data-l="3" data-r="3" class="on"></i><i data-l="3" data-r="3" class="on"></i><i data-l="3" data-r="3" class="on"></i><i data-l="3" data-r="3" class="on"></i><i data-l="3" data-r="3" class="on"></i><i data-l="3" data-r="3" class="on"></i><i data-l="3" data-r="3" class="on"></i><i data-l="3" data-r="3" class="on"></i><i data-l="3" data-r="3" class="on"></i><i data-l="3" data-r="3" class="on"></i><i data-l="3" data-r="4" class="on"></i><i data-l="3" data-r="4" class="on"></i><i data-l="3" data-r="4" class="on"></i><i data-l="3" data-r="4" class="on"></i><i data-l="3" data-r="4" class="on"></i><i data-l="3" data-r="4" class="on"></i><i data-l="3" data-r="4" class="on"></i><i data-l="3" data-r="4" class="on"></i><i data-l="3" data-r="4" class="on"></i><i data-l="3" data-r="4" class="on"></i><i data-l="3" data-r="4" class="on"></i><i data-l="3" data-r="4" class="on"></i><i data-l="2" data-r="1"></i><i data-l="2" data-r="2"></i><i data-l="2" data-r="2"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="2"></i><i data-l="1" data-r="2"></i><i data-l="1" data-r="2"></i><i data-l="1" data-r="2"></i><i data-l="1" data-r="2"></i><i data-l="1" data-r="3"></i><i data-l="1" data-r="3"></i><i data-l="1" data-r="3"></i><i data-l="1" data-r="3"></i><i data-l="1" data-r="3"></i><i data-l="1" data-r="4"></i><i data-l="1" data-r="4"></i><i data-l="1" data-r="4"></i><i data-l="1" data-r="4"></i></div>
   </div>
-  <img src="/assets/foto.jpg" alt="Retrato de Anderson Henrique" width="365" height="640" fetchpriority="high">
+  <div class="under"><p>Cientista político. Pós-doutorado no Centro de Estudos da Metrópole (CEM/USP).</p><p class="acts"><a class="btn" href="#publicacoes">Ver publicações</a><a class="btn alt" href="/assets/cv_pt.pdf" download>Baixar CV (PDF)</a></p></div>
 </section>
 
-<section class="plans" id="planos">
-  <h2>O que os planos de 2026 prometem sobre desastres</h2>
-  <p class="intro">Analisei, com apoio de modelos de linguagem, os planos de governo dos 172 candidatos a governador. Cada ponto é um candidato. Escolha um critério e veja quantos restam.</p>
-  <div class="tool">
-    <div class="ctl">
-      <div class="steps" role="group" aria-label="Critério"><button type="button" data-min="1" aria-pressed="false">Todos os planos</button><button type="button" data-min="3" aria-pressed="true">Mencionam risco ou desastre</button><button type="button" data-min="4" aria-pressed="false">Propõem ação concreta</button><button type="button" data-min="5" aria-pressed="false">Dão meta, prazo ou orçamento</button></div>
-      <label>Região <select id="region" autocomplete="off"><option value="">Brasil</option><option value="0">Centro-Oeste</option><option value="1">Nordeste</option><option value="2">Norte</option><option value="3">Sudeste</option><option value="4">Sul</option></select></label>
-    </div>
-    <div>
-      <p class="out" id="out" aria-live="polite"><b>128 de 172</b> candidatos (74,4%) mencionam risco ou desastre.</p>
-      <div class="dots" aria-hidden="true"><i data-l="5" data-r="1" class=on></i><i data-l="5" data-r="1" class=on></i><i data-l="5" data-r="3" class=on></i><i data-l="5" data-r="3" class=on></i><i data-l="4" data-r="0" class=on></i><i data-l="4" data-r="0" class=on></i><i data-l="4" data-r="0" class=on></i><i data-l="4" data-r="0" class=on></i><i data-l="4" data-r="1" class=on></i><i data-l="4" data-r="1" class=on></i><i data-l="4" data-r="1" class=on></i><i data-l="4" data-r="1" class=on></i><i data-l="4" data-r="1" class=on></i><i data-l="4" data-r="1" class=on></i><i data-l="4" data-r="1" class=on></i><i data-l="4" data-r="1" class=on></i><i data-l="4" data-r="1" class=on></i><i data-l="4" data-r="1" class=on></i><i data-l="4" data-r="1" class=on></i><i data-l="4" data-r="1" class=on></i><i data-l="4" data-r="1" class=on></i><i data-l="4" data-r="1" class=on></i><i data-l="4" data-r="1" class=on></i><i data-l="4" data-r="1" class=on></i><i data-l="4" data-r="1" class=on></i><i data-l="4" data-r="1" class=on></i><i data-l="4" data-r="2" class=on></i><i data-l="4" data-r="2" class=on></i><i data-l="4" data-r="2" class=on></i><i data-l="4" data-r="2" class=on></i><i data-l="4" data-r="2" class=on></i><i data-l="4" data-r="2" class=on></i><i data-l="4" data-r="2" class=on></i><i data-l="4" data-r="2" class=on></i><i data-l="4" data-r="2" class=on></i><i data-l="4" data-r="2" class=on></i><i data-l="4" data-r="2" class=on></i><i data-l="4" data-r="2" class=on></i><i data-l="4" data-r="2" class=on></i><i data-l="4" data-r="2" class=on></i><i data-l="4" data-r="2" class=on></i><i data-l="4" data-r="2" class=on></i><i data-l="4" data-r="2" class=on></i><i data-l="4" data-r="2" class=on></i><i data-l="4" data-r="2" class=on></i><i data-l="4" data-r="3" class=on></i><i data-l="4" data-r="3" class=on></i><i data-l="4" data-r="3" class=on></i><i data-l="4" data-r="3" class=on></i><i data-l="4" data-r="3" class=on></i><i data-l="4" data-r="3" class=on></i><i data-l="4" data-r="3" class=on></i><i data-l="4" data-r="3" class=on></i><i data-l="4" data-r="3" class=on></i><i data-l="4" data-r="3" class=on></i><i data-l="4" data-r="4" class=on></i><i data-l="4" data-r="4" class=on></i><i data-l="4" data-r="4" class=on></i><i data-l="4" data-r="4" class=on></i><i data-l="4" data-r="4" class=on></i><i data-l="3" data-r="0" class=on></i><i data-l="3" data-r="0" class=on></i><i data-l="3" data-r="0" class=on></i><i data-l="3" data-r="0" class=on></i><i data-l="3" data-r="0" class=on></i><i data-l="3" data-r="0" class=on></i><i data-l="3" data-r="0" class=on></i><i data-l="3" data-r="0" class=on></i><i data-l="3" data-r="0" class=on></i><i data-l="3" data-r="0" class=on></i><i data-l="3" data-r="0" class=on></i><i data-l="3" data-r="0" class=on></i><i data-l="3" data-r="0" class=on></i><i data-l="3" data-r="1" class=on></i><i data-l="3" data-r="1" class=on></i><i data-l="3" data-r="1" class=on></i><i data-l="3" data-r="1" class=on></i><i data-l="3" data-r="1" class=on></i><i data-l="3" data-r="1" class=on></i><i data-l="3" data-r="1" class=on></i><i data-l="3" data-r="1" class=on></i><i data-l="3" data-r="1" class=on></i><i data-l="3" data-r="1" class=on></i><i data-l="3" data-r="1" class=on></i><i data-l="3" data-r="1" class=on></i><i data-l="3" data-r="1" class=on></i><i data-l="3" data-r="1" class=on></i><i data-l="3" data-r="1" class=on></i><i data-l="3" data-r="1" class=on></i><i data-l="3" data-r="1" class=on></i><i data-l="3" data-r="1" class=on></i><i data-l="3" data-r="2" class=on></i><i data-l="3" data-r="2" class=on></i><i data-l="3" data-r="2" class=on></i><i data-l="3" data-r="2" class=on></i><i data-l="3" data-r="2" class=on></i><i data-l="3" data-r="2" class=on></i><i data-l="3" data-r="2" class=on></i><i data-l="3" data-r="2" class=on></i><i data-l="3" data-r="2" class=on></i><i data-l="3" data-r="2" class=on></i><i data-l="3" data-r="2" class=on></i><i data-l="3" data-r="2" class=on></i><i data-l="3" data-r="2" class=on></i><i data-l="3" data-r="2" class=on></i><i data-l="3" data-r="3" class=on></i><i data-l="3" data-r="3" class=on></i><i data-l="3" data-r="3" class=on></i><i data-l="3" data-r="3" class=on></i><i data-l="3" data-r="3" class=on></i><i data-l="3" data-r="3" class=on></i><i data-l="3" data-r="3" class=on></i><i data-l="3" data-r="3" class=on></i><i data-l="3" data-r="3" class=on></i><i data-l="3" data-r="3" class=on></i><i data-l="3" data-r="3" class=on></i><i data-l="3" data-r="4" class=on></i><i data-l="3" data-r="4" class=on></i><i data-l="3" data-r="4" class=on></i><i data-l="3" data-r="4" class=on></i><i data-l="3" data-r="4" class=on></i><i data-l="3" data-r="4" class=on></i><i data-l="3" data-r="4" class=on></i><i data-l="3" data-r="4" class=on></i><i data-l="3" data-r="4" class=on></i><i data-l="3" data-r="4" class=on></i><i data-l="3" data-r="4" class=on></i><i data-l="3" data-r="4" class=on></i><i data-l="2" data-r="1"></i><i data-l="2" data-r="2"></i><i data-l="2" data-r="2"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="2"></i><i data-l="1" data-r="2"></i><i data-l="1" data-r="2"></i><i data-l="1" data-r="2"></i><i data-l="1" data-r="2"></i><i data-l="1" data-r="3"></i><i data-l="1" data-r="3"></i><i data-l="1" data-r="3"></i><i data-l="1" data-r="3"></i><i data-l="1" data-r="3"></i><i data-l="1" data-r="4"></i><i data-l="1" data-r="4"></i><i data-l="1" data-r="4"></i><i data-l="1" data-r="4"></i></div>
-    </div>
-  </div>
-  <p class="note">“Propõem ação concreta” conta quem traz ação em metade ou mais das passagens sobre o tema. A classificação foi feita por modelos de linguagem e não foi validada por codificação humana: leia os dois últimos critérios como estimativas aproximadas. Há poucos candidatos por região.</p>
+<section class="method">
+  <h2>Como os 172 planos foram analisados</h2>
+  <p>Analisei, com apoio de modelos de linguagem, os planos de governo dos 172 candidatos a governador. Cada ponto acima é um candidato.</p>
+  <p>“Propõem ação concreta” conta quem traz ação em metade ou mais das passagens sobre o tema. A classificação foi feita por modelos de linguagem e não foi validada por codificação humana: leia os dois últimos critérios como estimativas aproximadas. Há poucos candidatos por região.</p>
   <p class="links"><a href="https://github.com/andersonheri/planos-governo-risco-desastre-2026/blob/main/relatorios/relatorio_final.pdf">Relatório completo (PDF)</a><a href="https://github.com/andersonheri/planos-governo-risco-desastre-2026/blob/main/publicacoes/sumario_executivo_narrativo.pdf">Sumário executivo (PDF)</a><a href="https://github.com/andersonheri/planos-governo-risco-desastre-2026">Dados e código</a></p>
 </section>
 
-<section id="novidades">
-  <h2>Novidades</h2>
-  <div class="news"><article class="news-item">
-        <div class="date">Set 2026</div>
-        <div>
-          <span class="tag-inline">Capítulo</span>
-          <span class="headline">Capítulo publicado: <em>Gestão de riscos e desastres no Brasil: um panorama da produção acadêmica nacional</em>.</span>
-          <div class="body">No livro <em>Governar na crise: política e políticas públicas na pandemia</em>, organizado por Vanessa Elias de Oliveira e Adriano Codato (1. ed., Porto Alegre: Zouk, 2026).</div>
-        </div>
-      </article><article class="news-item">
-        <div class="date">Set 2026</div>
-        <div>
-          <span class="tag-inline">Nota técnica</span>
-          <span class="headline">Como os candidatos a governador tratam risco e desastre nos planos de governo de 2026?</span>
-          <div class="body">Analisei os planos de governo dos 172 candidatos a governador com plano registrado nas eleições de 2026. 74,4% mencionam risco ou desastre em algum ponto, mas apenas 2,3% vinculam essas menções a metas ou métricas concretas. A metodologia combina um dicionário de termos com modelos de linguagem locais (gpt-oss-20b e gemma-4-26b, via LM Studio) e regras textuais, com leitura manual das 14 passagens do nível mais alto e teste de confiabilidade entre modelos (alfa de Krippendorff), usando o pacote <a href="https://ahenriquecp.com/acR/">acR</a>. <a href="https://github.com/andersonheri/planos-governo-risco-desastre-2026">Repositório</a> · <a href="https://github.com/andersonheri/planos-governo-risco-desastre-2026/blob/main/relatorios/relatorio_final.pdf">Relatório completo</a> · <a href="https://github.com/andersonheri/planos-governo-risco-desastre-2026/blob/main/publicacoes/sumario_executivo_narrativo.pdf">Sumário executivo</a></div>
-        </div>
-      </article><article class="news-item">
-        <div class="date">Set 2026</div>
-        <div>
-          <span class="tag-inline">Publicado</span>
-          <span class="headline">Livro publicado: <em>Policy Process Frameworks in Practice</em> (Routledge).</span>
-          <div class="body">Com Mariana Batista: capítulo <em>Nuts and Bolts of Punctuated Equilibrium: Theory, Methods, and Applications in Brazil</em> (p. 59–91), no livro organizado por Natália Sátyro, André Marenco e Mariana Batista, publicado em 9 de setembro de 2026. <a href="https://www.taylorfrancis.com/books/edit/10.4324/9781003777809/policy-process-frameworks-practice-nat%C3%A1lia-s%C3%A1tyro-andr%C3%A9-marenco-mariana-batista">Ver na Taylor &amp; Francis</a></div>
-        </div>
-      </article><article class="news-item">
-        <div class="date">Set 2026</div>
-        <div>
-          <span class="tag-inline">Docência</span>
-          <span class="headline">Ministrei o workshop <strong>Introdução à Inteligência Artificial Generativa nas Ciências Sociais</strong>, no CEM/USP.</span>
-          <div class="body">Oficina de dois dias sobre uso responsável de IA generativa na pesquisa, no ensino e na escrita acadêmica. Todo o material está aberto no repositório do curso, com destaque para o Manual de Sobrevivência: um guia de bolso com glossário, critérios para escolher (ou evitar) ferramentas de IA, ~29 modelos de prompt prontos para uso, um modelo de declaração de uso de IA para manuscritos e um template de log de decisões para documentar o processo, não só declará-lo depois. <a href="https://github.com/andersonheri/workshop-iag-ciencias-sociais">Ver repositório</a> · <a href="https://github.com/andersonheri/workshop-iag-ciencias-sociais/blob/main/handout/manual_sobrevivencia.tex">Manual de Sobrevivência</a></div>
-        </div>
-      </article></div>
-  <details><summary>Ver novidades anteriores</summary><div class="news"><article class="news-item">
-        <div class="date">Ago 2026</div>
-        <div>
-          <span class="tag-inline">Software</span>
-          <span class="headline">Pacote <strong>acR</strong> publicado no CRAN.</span>
-          <div class="body">O <em>acR: Content Analysis in R</em> (v0.3.2) está disponível oficialmente no CRAN: pipeline integrado de análise de conteúdo combinando codificação qualitativa assistida por LLMs e análise textual quantitativa clássica, com atenção especial a corpora em português e codebooks político-institucionais. Inclui pré-processamento, estatísticas descritivas, keyness, redes, nuvens de palavras, análise de sentimento (OpLexicon), modelagem de tópicos (LDA) e confiabilidade entre codificadores. <a href="https://ahenriquecp.com/acR/">Site do pacote</a> · <a href="https://cran.r-project.org/package=acR">CRAN</a> · <a href="https://github.com/andersonheri/acR">Código-fonte</a></div>
-        </div>
-      </article><article class="news-item">
-        <div class="date">Ago 2026</div>
-        <div>
-          <span class="tag-inline">Publicado</span>
-          <span class="headline">Artigo publicado na <em>Revista Brasileira de Ciências Sociais</em>.</span>
-          <div class="body">Batista, M.; <strong>Henrique, A.</strong>; Porto, L. <em>Investimento ou aprendizado? Incentivos da reeleição sobre a promoção de capacidades estatais nos municípios brasileiros.</em> RBCS, v. 41, e026, 2026. <a href="https://www.scielo.br/j/rbcsoc/a/DgS4xVYpcR7jYNW8fBDTPwp/">Ler no SciELO</a></div>
-        </div>
-      </article><article class="news-item">
-        <div class="date">Jul 2026</div>
-        <div>
-          <span class="tag-inline">Workshop</span>
-          <span class="headline">Ministrarei o <strong>Workshop de Análise Automatizada de Texto</strong> no SICSS-Brazil 2026.</span>
-          <div class="body">A sessão integra a programação do <em>Summer Institute in Computational Social Science</em> (SICSS-Brazil), sediado pela FGV-Comunicação, com edição de 30 de julho a 6 de agosto de 2026, em formato remoto. Minha oficina acontece na quarta-feira, 29 de julho, das 10h15 às 12h e das 13h30 às 15h (horário de Brasília). Programa completo em <a href="https://sicss.io/2026/brazil/">sicss.io/2026/brazil</a>.</div>
-        </div>
-      </article><article class="news-item">
-        <div class="date">Jul 2026</div>
-        <div>
-          <span class="tag-inline">Aprovação</span>
-          <span class="headline">Aprovação em concurso para professor efetivo na <strong>UNIRIO</strong>.</span>
-          <div class="body">3º lugar geral e 1º lugar nas vagas PPPIQ do concurso em Ciência Política, área de Estado e Governo (foco em Desenho de Pesquisa), Edital 13/2026.</div>
-        </div>
-      </article><article class="news-item">
-        <div class="date">Jun 2026</div>
-        <div>
-          <span class="tag-inline">Capítulo</span>
-          <span class="headline">Dois capítulos publicados em <em>Reformar o Estado: o que fazer?</em> (Jacarta/ENAP).</span>
-          <div class="body">Coautoria com Mariana Batista, L. Porto e Pedro Palotti (Cap. sobre capacidade estatal) e com L. A. C. Soares (Cap. sobre governança do imprevisto).</div>
-        </div>
-      </article><article class="news-item">
-        <div class="date">Mai 2026</div>
-        <div>
-          <span class="tag-inline">No prelo</span>
-          <span class="headline">Texto para Discussão do <strong>IPEA</strong> aceito.</span>
-          <div class="body">Palotti, P. L. M.; Linhares, P. T. F.; <strong>Henrique, A.</strong> <em>Capacidades estatais municipais e o desempenho na gestão de transferências intergovernamentais da União: lições para o federalismo fiscal brasileiro.</em></div>
-        </div>
-      </article><article class="news-item">
-        <div class="date">Nov 2025</div>
-        <div>
-          <span class="tag-inline">Pós-doc</span>
-          <span class="headline">Início do pós-doutorado no <strong>CEM/USP</strong> com bolsa FAPESP.</span>
-          <div class="body">Projeto <em>Entre Alertas e Abandono: Diagnosticando o Desempenho Municipal na Gestão de Riscos e Desastres Naturais nas Capitais Brasileiras</em> (proc. 2025/15250-0), supervisão de Ursula Peres (EACH/USP).</div>
-        </div>
-      </article><article class="news-item">
-        <div class="date">Mai 2025</div>
-        <div>
-          <span class="tag-inline">Doutorado</span>
-          <span class="headline">Tese defendida e <strong>recomendada para premiação</strong> pela banca no PPGCP/UFPE.</span>
-          <div class="body"><em>Missão: Imprevisto — Governança, Capacidades Estatais e Desempenho Municipal na Gestão de Risco e Desastres no Brasil.</em> Orientação de Dalson Britto Figueiredo Filho. <a href="https://repositorio.ufpe.br/handle/123456789/64483">Ler no RI/UFPE</a></div>
-        </div>
-      </article></div></details>
+<section id="sobre">
+  <h2>Sobre</h2>
+  <img src="/assets/foto.jpg" alt="Retrato de Anderson Henrique" width="365" height="640" loading="lazy">
+  <p>Sou cientista político, doutor pela Universidade Federal de Pernambuco (UFPE, 2025), e atualmente pesquisador de pós-doutorado no <a href="https://centrodametropole.fflch.usp.br/">Centro de Estudos da Metrópole (CEM)</a>, FAPESP/Cepid/USP, sob supervisão da Profa. Ursula Peres (EACH/USP). Também integro o <a href="https://www.qualigov.pro.br/">INCT sobre Qualidade de Governo e Políticas para o Desenvolvimento Sustentável (INCT-QualiGov)</a> e sou pesquisador-convidado no IPEA (Brasília), no projeto <em>Transferências Intergovernamentais e Federalismo Brasileiro</em>.</p>
+    <p>Meu trabalho investiga <strong>como o Estado brasileiro responde ao imprevisto</strong>: em particular, quem recebe recursos federais de emergência, quando, e por quê. Uso essa pergunta como fio para examinar federalismo, capacidade estatal e a política das transferências intergovernamentais nos municípios, combinando desenhos quantitativos e evidências qualitativas. Também escrevo sobre políticas públicas (implementação e avaliação) e sobre replicabilidade e métodos em Ciência Política.</p>
+    <p>Antes do pós-doutorado, fui professor substituto de Ciência Política na Universidade Federal do Vale do São Francisco (UNIVASF, 2022–2024) e professor colaborador no Mestrado Profissional de Sociologia em Rede Nacional (ProfSocio/UNIVASF, 2023–2025). Minha formação inclui mestrado e graduação na UFPE, um período sanduíche em Relações Internacionais na Universidade de Coimbra (2016) e treinamento em <em>Survey Data Analysis</em> na University of Essex (2019) e em <em>Research Transparency and Reproducibility</em> na UC Berkeley (2024).</p>
 </section>
 
 <section id="pesquisa">
@@ -268,6 +176,96 @@
   <p>Lista completa no <a href="https://lattes.cnpq.br/7628365040600511">Lattes</a> e no <a href="https://orcid.org/0000-0002-1842-2725">ORCID</a>.</p>
 </section>
 
+<section id="novidades">
+  <h2>Novidades</h2>
+  <div class="news"><article class="news-item">
+        <div class="date">Set 2026</div>
+        <div>
+          <span class="tag-inline">Capítulo</span>
+          <span class="headline">Capítulo publicado: <em>Gestão de riscos e desastres no Brasil: um panorama da produção acadêmica nacional</em>.</span>
+          <div class="body">No livro <em>Governar na crise: política e políticas públicas na pandemia</em>, organizado por Vanessa Elias de Oliveira e Adriano Codato (1. ed., Porto Alegre: Zouk, 2026).</div>
+        </div>
+      </article><article class="news-item">
+        <div class="date">Set 2026</div>
+        <div>
+          <span class="tag-inline">Nota técnica</span>
+          <span class="headline">Como os candidatos a governador tratam risco e desastre nos planos de governo de 2026?</span>
+          <div class="body">Analisei os planos de governo dos 172 candidatos a governador com plano registrado nas eleições de 2026. 74,4% mencionam risco ou desastre em algum ponto, mas apenas 2,3% vinculam essas menções a metas ou métricas concretas. A metodologia combina um dicionário de termos com modelos de linguagem locais (gpt-oss-20b e gemma-4-26b, via LM Studio) e regras textuais, com leitura manual das 14 passagens do nível mais alto e teste de confiabilidade entre modelos (alfa de Krippendorff), usando o pacote <a href="https://ahenriquecp.com/acR/">acR</a>. <a href="https://github.com/andersonheri/planos-governo-risco-desastre-2026">Repositório</a> · <a href="https://github.com/andersonheri/planos-governo-risco-desastre-2026/blob/main/relatorios/relatorio_final.pdf">Relatório completo</a> · <a href="https://github.com/andersonheri/planos-governo-risco-desastre-2026/blob/main/publicacoes/sumario_executivo_narrativo.pdf">Sumário executivo</a></div>
+        </div>
+      </article><article class="news-item">
+        <div class="date">Set 2026</div>
+        <div>
+          <span class="tag-inline">Publicado</span>
+          <span class="headline">Livro publicado: <em>Policy Process Frameworks in Practice</em> (Routledge).</span>
+          <div class="body">Com Mariana Batista: capítulo <em>Nuts and Bolts of Punctuated Equilibrium: Theory, Methods, and Applications in Brazil</em> (p. 59–91), no livro organizado por Natália Sátyro, André Marenco e Mariana Batista, publicado em 9 de setembro de 2026. <a href="https://www.taylorfrancis.com/books/edit/10.4324/9781003777809/policy-process-frameworks-practice-nat%C3%A1lia-s%C3%A1tyro-andr%C3%A9-marenco-mariana-batista">Ver na Taylor &amp; Francis</a></div>
+        </div>
+      </article><article class="news-item">
+        <div class="date">Set 2026</div>
+        <div>
+          <span class="tag-inline">Docência</span>
+          <span class="headline">Ministrei o workshop <strong>Introdução à Inteligência Artificial Generativa nas Ciências Sociais</strong>, no CEM/USP.</span>
+          <div class="body">Oficina de dois dias sobre uso responsável de IA generativa na pesquisa, no ensino e na escrita acadêmica. Todo o material está aberto no repositório do curso, com destaque para o Manual de Sobrevivência: um guia de bolso com glossário, critérios para escolher (ou evitar) ferramentas de IA, ~29 modelos de prompt prontos para uso, um modelo de declaração de uso de IA para manuscritos e um template de log de decisões para documentar o processo, não só declará-lo depois. <a href="https://github.com/andersonheri/workshop-iag-ciencias-sociais">Ver repositório</a> · <a href="https://github.com/andersonheri/workshop-iag-ciencias-sociais/blob/main/handout/manual_sobrevivencia.tex">Manual de Sobrevivência</a></div>
+        </div>
+      </article></div>
+  <details><summary>Ver novidades anteriores</summary><div class="news"><article class="news-item">
+        <div class="date">Ago 2026</div>
+        <div>
+          <span class="tag-inline">Software</span>
+          <span class="headline">Pacote <strong>acR</strong> publicado no CRAN.</span>
+          <div class="body">O <em>acR: Content Analysis in R</em> (v0.3.2) está disponível oficialmente no CRAN: pipeline integrado de análise de conteúdo combinando codificação qualitativa assistida por LLMs e análise textual quantitativa clássica, com atenção especial a corpora em português e codebooks político-institucionais. Inclui pré-processamento, estatísticas descritivas, keyness, redes, nuvens de palavras, análise de sentimento (OpLexicon), modelagem de tópicos (LDA) e confiabilidade entre codificadores. <a href="https://ahenriquecp.com/acR/">Site do pacote</a> · <a href="https://cran.r-project.org/package=acR">CRAN</a> · <a href="https://github.com/andersonheri/acR">Código-fonte</a></div>
+        </div>
+      </article><article class="news-item">
+        <div class="date">Ago 2026</div>
+        <div>
+          <span class="tag-inline">Publicado</span>
+          <span class="headline">Artigo publicado na <em>Revista Brasileira de Ciências Sociais</em>.</span>
+          <div class="body">Batista, M.; <strong>Henrique, A.</strong>; Porto, L. <em>Investimento ou aprendizado? Incentivos da reeleição sobre a promoção de capacidades estatais nos municípios brasileiros.</em> RBCS, v. 41, e026, 2026. <a href="https://www.scielo.br/j/rbcsoc/a/DgS4xVYpcR7jYNW8fBDTPwp/">Ler no SciELO</a></div>
+        </div>
+      </article><article class="news-item">
+        <div class="date">Jul 2026</div>
+        <div>
+          <span class="tag-inline">Workshop</span>
+          <span class="headline">Ministrei o <strong>Workshop de Análise Automatizada de Texto</strong> no SICSS-Brazil 2026.</span>
+          <div class="body">A sessão integrou a programação do <em>Summer Institute in Computational Social Science</em> (SICSS-Brazil), sediado pela FGV-Comunicação, com edição de 30 de julho a 6 de agosto de 2026, em formato remoto. Minha oficina aconteceu na quarta-feira, 29 de julho, das 10h15 às 12h e das 13h30 às 15h (horário de Brasília). Programa completo em <a href="https://sicss.io/2026/brazil/">sicss.io/2026/brazil</a>.</div>
+        </div>
+      </article><article class="news-item">
+        <div class="date">Jul 2026</div>
+        <div>
+          <span class="tag-inline">Aprovação</span>
+          <span class="headline">Aprovação em concurso para professor efetivo na <strong>UNIRIO</strong>.</span>
+          <div class="body">3º lugar geral e 1º lugar nas vagas PPPIQ do concurso em Ciência Política, área de Estado e Governo (foco em Desenho de Pesquisa), Edital 13/2026.</div>
+        </div>
+      </article><article class="news-item">
+        <div class="date">Jun 2026</div>
+        <div>
+          <span class="tag-inline">Capítulo</span>
+          <span class="headline">Dois capítulos publicados em <em>Reformar o Estado: o que fazer?</em> (Jacarta/ENAP).</span>
+          <div class="body">Coautoria com Mariana Batista, L. Porto e Pedro Palotti (Cap. sobre capacidade estatal) e com L. A. C. Soares (Cap. sobre governança do imprevisto).</div>
+        </div>
+      </article><article class="news-item">
+        <div class="date">Mai 2026</div>
+        <div>
+          <span class="tag-inline">No prelo</span>
+          <span class="headline">Texto para Discussão do <strong>IPEA</strong> aceito.</span>
+          <div class="body">Palotti, P. L. M.; Linhares, P. T. F.; <strong>Henrique, A.</strong> <em>Capacidades estatais municipais e o desempenho na gestão de transferências intergovernamentais da União: lições para o federalismo fiscal brasileiro.</em></div>
+        </div>
+      </article><article class="news-item">
+        <div class="date">Nov 2025</div>
+        <div>
+          <span class="tag-inline">Pós-doc</span>
+          <span class="headline">Início do pós-doutorado no <strong>CEM/USP</strong> com bolsa FAPESP.</span>
+          <div class="body">Projeto <em>Entre Alertas e Abandono: Diagnosticando o Desempenho Municipal na Gestão de Riscos e Desastres Naturais nas Capitais Brasileiras</em> (proc. 2025/15250-0), supervisão de Ursula Peres (EACH/USP).</div>
+        </div>
+      </article><article class="news-item">
+        <div class="date">Mai 2025</div>
+        <div>
+          <span class="tag-inline">Doutorado</span>
+          <span class="headline">Tese defendida e <strong>recomendada para premiação</strong> pela banca no PPGCP/UFPE.</span>
+          <div class="body"><em>Missão: Imprevisto — Governança, Capacidades Estatais e Desempenho Municipal na Gestão de Risco e Desastres no Brasil.</em> Orientação de Dalson Britto Figueiredo Filho. <a href="https://repositorio.ufpe.br/handle/123456789/64483">Ler no RI/UFPE</a></div>
+        </div>
+      </article></div></details>
+</section>
+
 <section id="dados">
   <h2>Dados e código</h2>
   <p>Materiais de replicação: bancos de dados e códigos dos meus artigos e projetos, mantidos no <a href="https://osf.io/ysj2q/">Open Science Framework (OSF)</a> e no <a href="https://github.com/andersonheri">GitHub</a>. Comprometido com pesquisa reprodutível desde o treinamento <em>Research Transparency and Reproducibility</em> (UC Berkeley, 2024).</p>
@@ -310,13 +308,6 @@
 
     <h3>Estágio docência, UFPE</h3>
     <p>Políticas Públicas I, Seminário de Pesquisa, Instituições Políticas I, Antropologia, Métodos Quantitativos I, Teoria Política I.</p>
-</section>
-
-<section id="sobre">
-  <h2>Sobre</h2>
-  <p>Sou cientista político, doutor pela Universidade Federal de Pernambuco (UFPE, 2025), e atualmente pesquisador de pós-doutorado no <a href="https://centrodametropole.fflch.usp.br/">Centro de Estudos da Metrópole (CEM)</a>, FAPESP/Cepid/USP, sob supervisão da Profa. Ursula Peres (EACH/USP). Também integro o <a href="https://www.qualigov.pro.br/">INCT sobre Qualidade de Governo e Políticas para o Desenvolvimento Sustentável (INCT-QualiGov)</a> e sou pesquisador-convidado no IPEA (Brasília), no projeto <em>Transferências Intergovernamentais e Federalismo Brasileiro</em>.</p>
-    <p>Meu trabalho investiga <strong>como o Estado brasileiro responde ao imprevisto</strong>: em particular, quem recebe recursos federais de emergência, quando, e por quê. Uso essa pergunta como fio para examinar federalismo, capacidade estatal e a política das transferências intergovernamentais nos municípios, combinando desenhos quantitativos e evidências qualitativas. Também escrevo sobre políticas públicas (implementação e avaliação) e sobre replicabilidade e métodos em Ciência Política.</p>
-    <p>Antes do pós-doutorado, fui professor substituto de Ciência Política na Universidade Federal do Vale do São Francisco (UNIVASF, 2022–2024) e professor colaborador no Mestrado Profissional de Sociologia em Rede Nacional (ProfSocio/UNIVASF, 2023–2025). Minha formação inclui mestrado e graduação na UFPE, um período sanduíche em Relações Internacionais na Universidade de Coimbra (2016) e treinamento em <em>Survey Data Analysis</em> na University of Essex (2019) e em <em>Research Transparency and Reproducibility</em> na UC Berkeley (2024).</p>
 </section>
 
 <section id="trajetoria">

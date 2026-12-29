@@ -12,5 +12,6 @@ exclude:
   - NEWS.md
   - README.md
   - TODO.md
+  - assets/font/public-sans.woff2
   - assets/cv_en.tex
   - assets/cv_pt.tex

@@ -23,25 +23,19 @@
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { open(false); menu.focus(); } });
 
     // Planos de governo: o HTML já traz os 172 pontos, com degrau (data-l) e região (data-r)
-    const dots = $$('.dots i'), steps = $$('.ctl .steps button'), region = $('#region');
-    const verb = { 1: pt ? 'registraram plano de governo.' : 'registered a government plan.',
-                   3: pt ? 'mencionam risco ou desastre.' : 'mention risk or disaster.',
-                   4: pt ? 'propõem ação concreta.' : 'propose concrete action.',
-                   5: pt ? 'dão meta, prazo ou orçamento.' : 'give a goal, deadline or budget.' };
-    let min = 3;
+    const dots = $$('.dots i'), region = $('#region'), level = $('#level');
     const draw = () => {
       let n = 0, total = 0;
       for (const d of dots) {
-        const here = !region.value || d.dataset.r === region.value, on = here && +d.dataset.l >= min;
+        const here = !region.value || d.dataset.r === region.value, on = here && +d.dataset.l >= +level.value;
         d.hidden = !here; d.classList.toggle('on', on); total += here; n += on;
       }
       const pct = (100 * n / total).toLocaleString(pt ? 'pt-BR' : 'en', { maximumFractionDigits: 1 });
-      const big = document.createElement('b');
-      big.textContent = `${n} ${pt ? 'de' : 'of'} ${total}`;
-      $('#out').replaceChildren(big, ` ${pt ? 'candidatos' : 'candidates'} (${pct}%) ${verb[min]}`);
+      const [where, what] = [region, level].map(s => s.selectedOptions[0].text);
+      $('#n').textContent = n; $('#total').textContent = total;
+      $('#out').textContent = pt ? `${n} de ${total} candidatos ${where} (${pct}%) ${what}.` : `${n} of ${total} candidates ${where} (${pct}%) ${what}.`;
     };
-    steps.forEach(b => b.onclick = () => { min = +b.dataset.min; press(steps, b); draw(); });
-    region.onchange = draw;
+    region.onchange = level.onchange = draw;
     draw();
 
     // Publicações: busca + tipo, com o estado na URL para poder compartilhar
