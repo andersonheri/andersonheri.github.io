@@ -45,9 +45,14 @@ python3 -m http.server 8000
 
 Abra <http://localhost:8000> no navegador. Ctrl+C encerra o servidor.
 
-## Trocar o destaque
+## Trocar os destaques
 
-A seção "Destaque" fica logo abaixo da abertura. Para mudar, troque o `<article>` dentro de `<section class="feature" id="destaque">` no `index.html` e o equivalente em `id="highlight"` no `en/index.html`. O resto da página não depende dele.
+A seção "Destaques" fica logo abaixo da abertura: `<section class="feature" id="destaque">` no `index.html` e `id="highlight"` no `en/index.html`. O resto da página não depende dela. Mude sempre nas duas versões.
+
+- **Destaque principal:** o primeiro `<article>`, à esquerda.
+- **Destaques menores:** os `<article>` dentro de `<div class="more">`, à direita. Coloque do mais recente para o mais antigo; três cabem bem.
+
+Modelo, igual para os dois casos:
 
 ```html
 <article>
@@ -58,10 +63,9 @@ A seção "Destaque" fica logo abaixo da abertura. Para mudar, troque o `<articl
 </article>
 ```
 
-- Para mostrar mais de um, coloque um `<article>` depois do outro.
 - Imagem é opcional: salve em `assets/` e use `<img src="/assets/arquivo.jpg" alt="Descrição" width="1200" height="800" loading="lazy">` com as medidas reais.
-- Para não ter destaque nenhum, apague a seção inteira e o link "Destaque" do menu.
 - O gráfico dos planos de 2026 é o `<article id="planos">`. Se sair, ele continua no histórico do Git e pode voltar. Não use dois ao mesmo tempo.
+- Para não ter destaque nenhum, apague a seção inteira e o link "Destaques" do menu.
 
 ## Regras que evitam quebrar o site
 

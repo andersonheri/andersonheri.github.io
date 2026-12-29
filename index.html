@@ -5,20 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="theme-color" content="#0d4a30">
+<meta name="theme-color" content="#fbfcfd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12131c" media="(prefers-color-scheme: dark)">
 <title>Anderson Henrique · Ciência Política</title>
 <meta name="description" content="Anderson Henrique, pesquisador de pós-doutorado em Ciência Política no CEM/USP. Federalismo, políticas públicas, capacidade estatal, gestão de risco e desastres.">
 <meta name="author" content="Anderson Henrique">
 <link rel="canonical" href="https://ahenriquecp.com/">
 <link rel="alternate" hreflang="pt-br" href="https://ahenriquecp.com/">
 <link rel="alternate" hreflang="en" href="https://ahenriquecp.com/en/">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230d4a30'/%3E%3Ctext x='50' y='68' font-family='Georgia,serif' font-size='58' font-weight='700' fill='%23fbfaf7' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231b1d2a'/%3E%3Ctext x='50' y='68' font-family='Georgia,serif' font-size='58' font-weight='700' fill='%23fbfaf7' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
 <meta property="og:title" content="Anderson Henrique · Ciência Política">
 <meta property="og:description" content="Pesquisador de pós-doutorado no CEM/USP. Federalismo, capacidade estatal, gestão de risco e desastres.">
 <meta property="og:url" content="https://ahenriquecp.com/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://ahenriquecp.com/assets/foto.jpg">
-<link rel="preload" href="/assets/font/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/font/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js"></script>
 </head>
@@ -28,7 +29,7 @@
   <a class="brand" href="#top" translate="no">Anderson Henrique</a>
   <button type="button" class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav" aria-label="Principal">
-    <a href="#destaque">Destaque</a><a href="#sobre">Sobre</a><a href="#pesquisa">Pesquisa</a><a href="#publicacoes">Publicações</a><a href="#dados">Dados</a><a href="#docencia">Ensino</a><a href="#contato">Contato</a>
+    <a href="#destaque">Destaques</a><a href="#sobre">Sobre</a><a href="#pesquisa">Pesquisa</a><a href="#publicacoes">Publicações</a><a href="#dados">Dados</a><a href="#docencia">Ensino</a><a href="#contato">Contato</a>
     <a href="/en/" hreflang="en" lang="en">English</a>
     <button type="button" class="theme" aria-pressed="false">Tema escuro</button>
   </nav>
@@ -44,19 +45,39 @@
   <img src="/assets/foto.jpg" alt="Retrato de Anderson Henrique" width="365" height="640" fetchpriority="high">
 </section>
 
-<!-- Destaque: para trocar, substitua o <article> abaixo. Modelo pronto em MANUTENCAO.md. -->
+<!-- Destaques: o primeiro <article> é o principal; os de .more são os menores. Modelo pronto em MANUTENCAO.md. -->
 <section class="feature" id="destaque">
-  <h2>Destaque</h2>
+  <h2>Destaques</h2>
   <article id="planos">
     <h3>O que os planos de governo de 2026 prometem sobre desastres</h3>
     <p class="date">Set 2026</p>
     <p class="say">Nos planos de governo de 2026, dos <span id="total">172</span> candidatos a governador <select id="region" aria-label="Região" autocomplete="off"><option value="">do Brasil</option><option value="0">do Centro-Oeste</option><option value="1">do Nordeste</option><option value="2">do Norte</option><option value="3">do Sudeste</option><option value="4">do Sul</option></select>, <strong id="n">128</strong> <span class="nw"><select id="level" aria-label="Critério" autocomplete="off"><option value="1">têm plano registrado</option><option value="3" selected>mencionam risco ou desastre</option><option value="4">propõem ação concreta</option><option value="5">dão meta, prazo ou orçamento</option></select>.</span></p>
     <p class="vh" id="out" role="status">128 de 172 candidatos do Brasil (74,4%) mencionam risco ou desastre.</p>
     <div class="dots" aria-hidden="true"><i data-l="5" data-r="1" class="on"></i><i data-l="5" data-r="1" class="on"></i><i data-l="5" data-r="3" class="on"></i><i data-l="5" data-r="3" class="on"></i><i data-l="4" data-r="0" class="on"></i><i data-l="4" data-r="0" class="on"></i><i data-l="4" data-r="0" class="on"></i><i data-l="4" data-r="0" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="1" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="2" class="on"></i><i data-l="4" data-r="3" class="on"></i><i data-l="4" data-r="3" class="on"></i><i data-l="4" data-r="3" class="on"></i><i data-l="4" data-r="3" class="on"></i><i data-l="4" data-r="3" class="on"></i><i data-l="4" data-r="3" class="on"></i><i data-l="4" data-r="3" class="on"></i><i data-l="4" data-r="3" class="on"></i><i data-l="4" data-r="3" class="on"></i><i data-l="4" data-r="3" class="on"></i><i data-l="4" data-r="4" class="on"></i><i data-l="4" data-r="4" class="on"></i><i data-l="4" data-r="4" class="on"></i><i data-l="4" data-r="4" class="on"></i><i data-l="4" data-r="4" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="0" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="1" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="2" class="on"></i><i data-l="3" data-r="3" class="on"></i><i data-l="3" data-r="3" class="on"></i><i data-l="3" data-r="3" class="on"></i><i data-l="3" data-r="3" class="on"></i><i data-l="3" data-r="3" class="on"></i><i data-l="3" data-r="3" class="on"></i><i data-l="3" data-r="3" class="on"></i><i data-l="3" data-r="3" class="on"></i><i data-l="3" data-r="3" class="on"></i><i data-l="3" data-r="3" class="on"></i><i data-l="3" data-r="3" class="on"></i><i data-l="3" data-r="4" class="on"></i><i data-l="3" data-r="4" class="on"></i><i data-l="3" data-r="4" class="on"></i><i data-l="3" data-r="4" class="on"></i><i data-l="3" data-r="4" class="on"></i><i data-l="3" data-r="4" class="on"></i><i data-l="3" data-r="4" class="on"></i><i data-l="3" data-r="4" class="on"></i><i data-l="3" data-r="4" class="on"></i><i data-l="3" data-r="4" class="on"></i><i data-l="3" data-r="4" class="on"></i><i data-l="3" data-r="4" class="on"></i><i data-l="2" data-r="1"></i><i data-l="2" data-r="2"></i><i data-l="2" data-r="2"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="0"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="1"></i><i data-l="1" data-r="2"></i><i data-l="1" data-r="2"></i><i data-l="1" data-r="2"></i><i data-l="1" data-r="2"></i><i data-l="1" data-r="2"></i><i data-l="1" data-r="3"></i><i data-l="1" data-r="3"></i><i data-l="1" data-r="3"></i><i data-l="1" data-r="3"></i><i data-l="1" data-r="3"></i><i data-l="1" data-r="4"></i><i data-l="1" data-r="4"></i><i data-l="1" data-r="4"></i><i data-l="1" data-r="4"></i></div>
-    <p>Analisei, com apoio de modelos de linguagem, os planos de governo dos 172 candidatos a governador. Cada ponto acima é um candidato.</p>
+    <p>Analisei, com apoio de modelos de linguagem, os planos de governo dos 172 candidatos a governador. Cada ponto é um candidato: em amarelo, quem menciona o tema; em laranja, quem propõe ação concreta; em vermelho, quem dá meta, prazo ou orçamento.</p>
     <p>“Propõem ação concreta” conta quem traz ação em metade ou mais das passagens sobre o tema. A classificação foi feita por modelos de linguagem e não foi validada por codificação humana: leia os dois últimos critérios como estimativas aproximadas. Há poucos candidatos por região.</p>
     <p class="links"><a href="https://github.com/andersonheri/planos-governo-risco-desastre-2026/blob/main/relatorios/relatorio_final.pdf">Relatório completo (PDF)</a><a href="https://github.com/andersonheri/planos-governo-risco-desastre-2026/blob/main/publicacoes/sumario_executivo_narrativo.pdf">Sumário executivo (PDF)</a><a href="https://github.com/andersonheri/planos-governo-risco-desastre-2026">Dados e código</a></p>
   </article>
+  <div class="more">
+    <article>
+      <h3>Manual de Sobrevivência do Cientista Social com IA</h3>
+      <p class="date">Set 2026</p>
+      <p>Guia de bolso para usar IA generativa na pesquisa com responsabilidade.</p>
+      <p class="links"><a href="https://github.com/andersonheri/workshop-iag-ciencias-sociais/blob/main/handout/manual_sobrevivencia.tex">Baixar o manual</a></p>
+    </article>
+    <article>
+      <h3>Pacote acR no CRAN</h3>
+      <p class="date">Ago 2026</p>
+      <p>Análise de conteúdo em R, com codificação qualitativa assistida por modelos de linguagem e atenção especial a textos em português.</p>
+      <p class="links"><a href="https://ahenriquecp.com/acR/">Conhecer o acR</a></p>
+    </article>
+    <article>
+      <h3>Investimento ou aprendizado? Incentivos da reeleição</h3>
+      <p class="date">Ago 2026</p>
+      <p>Artigo na <em>Revista Brasileira de Ciências Sociais</em>, com Mariana Batista e L. Porto, sobre capacidades estatais nos municípios.</p>
+      <p class="links"><a href="https://www.scielo.br/j/rbcsoc/a/DgS4xVYpcR7jYNW8fBDTPwp/">Ler no SciELO</a></p>
+    </article>
+  </div>
 </section>
 
 <section id="sobre">
@@ -109,75 +130,75 @@
     <p id="count" aria-live="polite"></p>
   </div>
   <section class="group" data-kind="prelo"><h3>Artigos no prelo</h3><ul class="pubs">
-      <li>
+      <li><span class="yr" aria-hidden="true">2026</span><div>
         Palotti, P. L. M.; Linhares, P. T. F.; <strong>Henrique, A.</strong> Capacidades estatais municipais e o desempenho na gestão de transferências intergovernamentais da União: lições para o federalismo fiscal brasileiro. <span class="venue">Texto para Discussão (IPEA)</span>. <span class="year">2026</span>. <span class="badge new">no prelo</span>
-      </li>
+      </div></li>
     </ul></section><section class="group" data-kind="capitulo"><h3>Capítulos de livros</h3><ul class="pubs">
-      <li>
+      <li><span class="yr" aria-hidden="true">2026</span><div>
         <strong>Henrique, A.</strong> Gestão de riscos e desastres no Brasil: um panorama da produção acadêmica nacional. In: Oliveira, V. E.; Codato, A. (Orgs.), <span class="venue">Governar na crise: política e políticas públicas na pandemia</span>. 1. ed. Porto Alegre: Zouk, <span class="year">2026</span>, p. 29–52.
-      </li>
-      <li>
+      </div></li>
+      <li><span class="yr" aria-hidden="true">2026</span><div>
         Batista, M.; <strong>Henrique, A.</strong> Nuts and Bolts of Punctuated Equilibrium: Theory, Methods, and Applications in Brazil. In: Sátyro, N.; Marenco, A.; Batista, M. (Eds.), <span class="venue">Policy Process Frameworks in Practice: Critical Analysis From Brazil and Latin America</span>. Abingdon: Routledge, <span class="year">2026</span>, p. 59–91. <a class="link-out" href="https://www.taylorfrancis.com/books/edit/10.4324/9781003777809/policy-process-frameworks-practice-nat%C3%A1lia-s%C3%A1tyro-andr%C3%A9-marenco-mariana-batista">Taylor &amp; Francis</a>
-      </li>
-      <li>
+      </div></li>
+      <li><span class="yr" aria-hidden="true">2026</span><div>
         <strong>Henrique, A.</strong>; Batista, M.; Porto, L.; Palotti, P. L. M. O Estado em números: construindo bons índices e interpretações de capacidade estatal. In: Gomide, A.; Marenco, A.; Oliveira, V. E. (Orgs.), <span class="venue">Reformar o Estado: o que fazer?</span>. Porto Alegre: Jacarta/ENAP, <span class="year">2026</span>, p. 224–238. <a class="link-out" href="https://repositorio.enap.gov.br/handle/1/9929">RI/ENAP</a>
-      </li>
-      <li>
+      </div></li>
+      <li><span class="yr" aria-hidden="true">2026</span><div>
         <strong>Henrique, A.</strong>; Soares, L. A. C. Governança do imprevisto: indicadores, diagnósticos e janelas de oportunidade na gestão de risco e desastres. In: Gomide, A.; Marenco, A.; Oliveira, V. E. (Orgs.), <span class="venue">Reformar o Estado: o que fazer?</span>. Porto Alegre: Jacarta/ENAP, <span class="year">2026</span>, p. 312–329. <a class="link-out" href="https://repositorio.enap.gov.br/handle/1/9929">RI/ENAP</a>
-      </li>
-      <li>
+      </div></li>
+      <li><span class="yr" aria-hidden="true">2023</span><div>
         <strong>Henrique, A.</strong>; Braga, D. D. A. Programa Brasil Alfabetizado: uma avaliação da teoria do programa. In: Nascimento, P.; Barros, A. T. D. L. (Orgs.), <span class="venue">Ciência Política: uma proposta educativa — Políticas públicas, v. 2</span>. Campina Grande: Eduepb, <span class="year">2023</span>, p. 139–159.
-      </li>
-      <li>
+      </div></li>
+      <li><span class="yr" aria-hidden="true">2022</span><div>
         Silva, A. H.; Batista, M. A politização dos desastres naturais: alinhamento partidário e a alocação de recursos federais de emergência para os municípios no Brasil. In: <span class="venue">IV Simpósio de Direito Eleitoral do Nordeste</span>. Campina Grande: Abradep, <span class="year">2022</span>, p. 417–446.
-      </li>
+      </div></li>
     </ul></section><section class="group" data-kind="artigo"><h3>Artigos em periódicos</h3><ul class="pubs">
-      <li>
+      <li><span class="yr" aria-hidden="true">2026</span><div>
         Batista, M.; <strong>Henrique, A.</strong>; Porto, L. Investimento ou aprendizado? Incentivos da reeleição sobre a promoção de capacidades estatais nos municípios brasileiros. <span class="venue">Revista Brasileira de Ciências Sociais</span>, 41, e026, <span class="year">2026</span>. <a class="link-out" href="https://www.scielo.br/j/rbcsoc/a/DgS4xVYpcR7jYNW8fBDTPwp/">SciELO</a>
-      </li>
-      <li>
+      </div></li>
+      <li><span class="yr" aria-hidden="true">2020</span><div>
         <strong>Henrique, A.</strong>; Batista, M. Politização dos desastres naturais: alinhamento partidário, declarações de emergência e a alocação de recursos federais para os municípios no Brasil. <span class="venue">Opinião Pública</span>, 26, 522–555, <span class="year">2020</span>. <a class="link-out" href="https://www.scielo.br/j/op/a/dBytWtzrvYYVGY656TzzVDp/">SciELO</a>
-      </li>
-      <li>
+      </div></li>
+      <li><span class="yr" aria-hidden="true">2020</span><div>
         Ferreira, D. R. F.; <strong>Henrique, A.</strong>; Cavalcanti, D. B.; Melo, J. M. F. O. Perfil sociopedagógico municipal: um estudo de caso dos professores em Gravatá (PE). <span class="venue">Revista de Administração Educacional</span>, 11, 49–74, <span class="year">2020</span>.
-      </li>
-      <li>
+      </div></li>
+      <li><span class="yr" aria-hidden="true">2020</span><div>
         Barros, A. T.; Busanello, E.; <strong>Henrique, A.</strong>; Fernandes, A. A. T. Representação política feminina sob a ótica das eleitoras brasileiras. <span class="venue">Século XXI — Revista de Ciências Sociais</span>, 10, 263–300, <span class="year">2020</span>.
-      </li>
-      <li>
+      </div></li>
+      <li><span class="yr" aria-hidden="true">2020</span><div>
         Assis, A. C. O.; <strong>Henrique, A.</strong>; Bittencourt, N. V.; Lima, K. G. C. Mapeando os ataques no espaço cibernético: análise descritiva dos principais atores e tendências (2006–2019). <span class="venue">Política Hoje</span>, 29, 212–234, <span class="year">2020</span>.
-      </li>
-      <li>
+      </div></li>
+      <li><span class="yr" aria-hidden="true">2019</span><div>
         <strong>Henrique, A.</strong>; Braga, D. D. A. Programa Brasil Alfabetizado: uma avaliação da teoria do programa. <span class="venue">Espaço Público</span>, 9, 10–29, <span class="year">2019</span>. <a class="link-out" href="https://periodicos.ufpe.br/revistas/politicaspublicas/article/view/242896">Periódicos UFPE</a>
-      </li>
-      <li>
+      </div></li>
+      <li><span class="yr" aria-hidden="true">2019</span><div>
         <strong>Henrique, A.</strong> Percepção macroeconômica, felicidade e ideologia: um estudo de caso do Brasil (2010–2016). <span class="venue">Revista Eletrônica de Ciência Política — RECP</span>, 11, 132–153, <span class="year">2019</span>. <a class="link-out" href="https://revistas.ufpr.br/politica/article/view/70099">RECP</a>
-      </li>
-      <li>
+      </div></li>
+      <li><span class="yr" aria-hidden="true">2018</span><div>
         Ferreira, D. R. F.; <strong>Henrique, A.</strong> O mapa das parcerias público-privadas em saneamento no Brasil: uma análise comparada (2006–2017). <span class="venue">Polis (Santiago)</span>, 17, 275–293, <span class="year">2018</span>. <a class="link-out" href="https://journals.openedition.org/polis/15972">OpenEdition</a>
-      </li>
-      <li>
+      </div></li>
+      <li><span class="yr" aria-hidden="true">2016</span><div>
         <strong>Henrique, A.</strong>; Fernandes, A. A. T.; Nascimento, W. S. Desigualdade, desenvolvimento humano e corrupção nos estados brasileiros. <span class="venue">Em Tese (Florianópolis)</span>, 13, 167–188, <span class="year">2016</span>. <a class="link-out" href="https://www.academia.edu/30356420/">Texto</a>
-      </li>
-      <li>
+      </div></li>
+      <li><span class="yr" aria-hidden="true">2016</span><div>
         Silva, L. E. O.; Torres, M. V. S.; <strong>Henrique, A.</strong>; Stainer, A. Q. As democracias e as ondas ambientais: evidências de um estudo empírico. <span class="venue">Teoria &amp; Sociedade (UFMG)</span>, 24, 25–42, <span class="year">2016</span>.
-      </li>
-      <li>
+      </div></li>
+      <li><span class="yr" aria-hidden="true">2016</span><div>
         Dofonnou, N. B.; <strong>Henrique, A.</strong>; Stainer, A. Q. Os acordos firmados no continente africano e sua relação com os processos de integração regional: o caso da União Africana. <span class="venue">Política Hoje</span>, 25, 133–159, <span class="year">2016</span>.
-      </li>
-      <li>
+      </div></li>
+      <li><span class="yr" aria-hidden="true">2014</span><div>
         Figueiredo Filho, D. B.; Rocha, E. C.; Paranhos, R.; Silva Jr., J. A.; <strong>Henrique, A.</strong>; Silva, D. P. A.; Silva, L. E. O. Análise fatorial garantida ou o seu dinheiro de volta: uma introdução à redução de dados. <span class="venue">RECP</span>, 5, 185–211, <span class="year">2014</span>.
-      </li>
+      </div></li>
     </ul></section><section class="group" data-kind="tese"><h3>Teses e dissertações</h3><ul class="pubs">
-      <li>
+      <li><span class="yr" aria-hidden="true">2025</span><div>
         <strong>Silva, A. H.</strong> <em>Missão: Imprevisto — Governança, Capacidades Estatais e Desempenho Municipal na Gestão de Risco e Desastres no Brasil.</em> Tese (Doutorado em Ciência Política) — UFPE, <span class="year">2025</span>. Orientação: Dalson Britto Figueiredo Filho. Recomendada para premiação pela banca. <a class="link-out" href="https://repositorio.ufpe.br/handle/123456789/64483">RI/UFPE</a>
-      </li>
-      <li>
+      </div></li>
+      <li><span class="yr" aria-hidden="true">2021</span><div>
         <strong>Silva, A. H.</strong> <em>Desastres naturais, recursos federais de emergência e eleições municipais no Brasil (2012): evidências de um estudo de caso.</em> Dissertação (Mestrado em Ciência Política) — UFPE, <span class="year">2021</span>. Orientação: Gabriela da Silva Tarouco. Coorientação: Davi Cordeiro Moreira. <a class="link-out" href="https://repositorio.ufpe.br/handle/123456789/44236">RI/UFPE</a>
-      </li>
-      <li>
+      </div></li>
+      <li><span class="yr" aria-hidden="true">2018</span><div>
         <strong>Silva, A. H.</strong> <em>'As águas de janeiro valem dinheiro!' O efeito do alinhamento político nas Transferências Federais de Emergência no Brasil (2009–2015).</em> Monografia (Graduação em Ciência Política) — UFPE, <span class="year">2018</span>. Orientação: Mariana Batista da Silva.
-      </li>
+      </div></li>
     </ul></section>
   <p class="none" hidden>Nenhuma publicação encontrada. Tente outro termo ou limpe a busca. <button type="button" id="clear">Limpar busca</button></p>
   <p>Lista completa no <a href="https://lattes.cnpq.br/7628365040600511">Lattes</a> e no <a href="https://orcid.org/0000-0002-1842-2725">ORCID</a>.</p>

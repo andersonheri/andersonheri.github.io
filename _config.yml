@@ -13,5 +13,7 @@ exclude:
   - README.md
   - TODO.md
   - assets/font/public-sans.woff2
+  - assets/font/figtree.woff2
+  - assets/font/OFL-figtree.txt
   - assets/cv_en.tex
   - assets/cv_pt.tex

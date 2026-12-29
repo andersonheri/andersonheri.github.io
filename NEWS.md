@@ -3,6 +3,19 @@
 > Entrada mais recente no topo.
 > **Convenção de timestamp**: Todas as datas em cabeçalhos (## YYYY-MM-DD HH:MM) e no campo Data/Hora dos metadados DEVEM incluir hora e minuto no fuso local. Nunca use datas isoladas.
 
+## 2026-12-29 18:13 — Design claro com vários destaques
+
+- **Design**: o autor escolheu a opção A (Clara), que substitui a Frase em PT e EN: fundo claro, fonte Instrument Sans e cor concentrada no gráfico. A página 404 acompanha.
+- **Destaques**: a seção passa a ter um item principal (planos de governo) e três menores: Manual de Sobrevivência, pacote acR e artigo na RBCS.
+- **Gráfico**: o texto agora explica o que significa cada cor dos pontos.
+- **Manutenção**: `MANUTENCAO.md` explica como trocar os destaques; `_config.yml` deixa a fonte anterior fora do site.
+
+**Metadados de Execução**:
+- **Data/Hora**: 2026-12-29 18:13 (Horário Local)
+- **Agente**: Claude / Opus 5.6 / Claude Code
+- **Mensagem do Commit**: "Aplica o design claro com vários destaques"
+- **Arquivos afetados**: index.html, en/index.html, 404.html, assets/site.css, assets/font/instrument-sans.woff2, assets/font/OFL-instrument-sans.txt, _config.yml, MANUTENCAO.md
+
 ## 2026-12-29 18:09 — Destaque separado da abertura
 
 - **Estrutura**: a pedido do autor, os planos de governo deixam de ser a abertura e viram o primeiro item da seção "Destaque", que pode ser trocada ou receber outros itens. A abertura passa a apresentar o autor, com foto (PT e EN).
