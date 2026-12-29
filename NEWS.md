@@ -3,6 +3,19 @@
 > Entrada mais recente no topo.
 > **Convenção de timestamp**: Todas as datas em cabeçalhos (## YYYY-MM-DD HH:MM) e no campo Data/Hora dos metadados DEVEM incluir hora e minuto no fuso local. Nunca use datas isoladas.
 
+## 2026-12-29 17:53 — Correção de vínculos e competências nos CVs
+
+- **Vínculos**: anos de entrada confirmados pelo autor: INCT-QualiGov 2025, Polikt 2023, CPL 2022 (REPSAL 2026 e UFPE 2013 mantidos).
+- **Software**: removidos Stata, NVivo e QGIS; mantidos R, SPSS e LaTeX.
+- **Layout**: links longos quebram dentro da margem (o do workshop saía da página) e datas não se partem em duas linhas; o fio dos títulos não corta mais as letras nem deixa título solto no fim da página.
+- **Confirmados sem alteração**: inglês fluente; livro da Routledge (2026, p. 59–91).
+
+**Metadados de Execução**:
+- **Data/Hora**: 2026-12-29 17:53 (Horário Local)
+- **Agente**: Claude / Opus 5.6 / Claude Code
+- **Mensagem do Commit**: "Corrige anos de vínculos e softwares nos CVs"
+- **Arquivos afetados**: assets/cv_pt.tex, assets/cv_en.tex, assets/cv_pt.pdf, assets/cv_en.pdf
+
 ## 2026-12-29 17:47 — Proposta de redesign e correções de segurança
 
 - **Design**: abas substituídas por página única com navegação fixa; gráfico interativo dos 172 planos de governo; busca e filtro de publicações com estado na URL; CSS e JS compartilhados entre PT e EN (`assets/site.css`, `assets/site.js`).

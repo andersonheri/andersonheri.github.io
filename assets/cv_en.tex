@@ -7,6 +7,8 @@
 \usepackage{titlesec}
 \usepackage{enumitem}
 \usepackage{hyperref}
+\usepackage{xurl}
+\urlstyle{same}
 \usepackage{parskip}
 
 \hypersetup{
@@ -21,14 +23,15 @@
 
 \titleformat{\section}
   {\normalsize\bfseries\MakeUppercase}
-  {}{0em}{}[\vspace{-0.35em}\hrule\vspace{0.85em}]
+  {}{0em}{}[\nobreak\vspace{0.1em}\hrule\nobreak\vspace{0.85em}]
 
 \titlespacing*{\section}{0pt}{1.6em}{1.0em}
 
-\newcommand{\cvsubsection}[1]{\vspace{0.9em}\textit{#1}\par\vspace{0.35em}}
+\newcommand{\cvsubsection}[1]{\vspace{0.9em}\textit{#1}\par\nobreak\vspace{0.35em}\nobreak}
 
 \newcommand{\entry}[2]{\noindent\textbf{#1}\hfill #2\par\vspace{0.15em}}
-\newcommand{\entryplain}[2]{\noindent#1\hfill #2\par\vspace{0.15em}}
+% data inteira e sempre à direita, mesmo quando desce de linha
+\newcommand{\entryplain}[2]{\noindent#1\unskip\nobreak\hfil\penalty50\hskip1em\hbox{}\nobreak\hfill\mbox{#2}\par\vspace{0.15em}}
 \newcommand{\detail}[1]{\noindent\hspace*{1.5em}#1\par\vspace{0.15em}}
 \newcommand{\detailem}[1]{\noindent\hspace*{1.5em}\textit{#1}\par\vspace{0.15em}}
 
@@ -146,7 +149,7 @@ São Paulo, SP --- Brazil\\[0.3em]
 
 \cvsubsection{Technical Reports}
 \begin{enumerate}[leftmargin=0.3in,itemsep=0.4em,parsep=0pt]
-\item \textbf{Henrique, A.} ``How do gubernatorial candidates address risk and disaster in their 2026 government plans?'' Technical report and executive summary. 2026 Elections, 2026. \href{https://github.com/andersonheri/planos-governo-risco-desastre-2026}{github.com/andersonheri/planos-governo-risco-desastre-2026}.
+\item \textbf{Henrique, A.} ``How do gubernatorial candidates address risk and disaster in their 2026 government plans?'' Technical report and executive summary. 2026 Elections, 2026. \href{https://github.com/andersonheri/planos-governo-risco-desastre-2026}{\nolinkurl{github.com/andersonheri/planos-governo-risco-desastre-2026}}.
 \end{enumerate}
 
 \section{Invited Talks and Presentations}
@@ -164,8 +167,8 @@ São Paulo, SP --- Brazil\\[0.3em]
 \section{Teaching Experience}
 
 \cvsubsection{Open Teaching Materials}
-\entryplain{\textit{Social Scientist's Survival Manual for AI} --- guide with glossary, usage criteria, ~29 prompt templates, and an AI usage declaration template.}{2026}
-\entryplain{Workshop \textit{Introduction to Generative AI in the Social Sciences} (CEM/USP). \href{https://github.com/andersonheri/workshop-iag-ciencias-sociais}{github.com/andersonheri/workshop-iag-ciencias-sociais}.}{2026}
+\entryplain{\textit{Social Scientist's Survival Manual for AI} --- guide with glossary, usage criteria, \textasciitilde{}29 prompt templates, and an AI usage declaration template.}{2026}
+\entryplain{Workshop \textit{Introduction to Generative AI in the Social Sciences} (CEM/USP). \href{https://github.com/andersonheri/workshop-iag-ciencias-sociais}{\nolinkurl{github.com/andersonheri/workshop-iag-ciencias-sociais}}.}{2026}
 
 \vspace{0.9em}
 \cvsubsection{Graduate --- Professional Master in Sociology (ProfSocio, UNIVASF)}
@@ -196,10 +199,10 @@ São Paulo, SP --- Brazil\\[0.3em]
 \section{Research Groups and Networks}
 
 \entryplain{Center for the Study of the Metropolis (CEM), USP --- Postdoctoral Fellow}{2025--present}
-\entryplain{National Institute of Science and Technology on Quality of Government (INCT-QualiGov)}{2020--present}
+\entryplain{National Institute of Science and Technology on Quality of Government (INCT-QualiGov)}{2025--present}
 \entryplain{Institutions, Government and Public Policy Research Group, DCP/UFPE}{2013--present}
-\entryplain{Polikt --- Institutions, Participation and Political Culture, UNIVASF}{2022--present}
-\entryplain{Local Crisis and Politics Consortium (CPL), UFABC/UFPR/UFPE}{2023--present}
+\entryplain{Polikt --- Institutions, Participation and Political Culture, UNIVASF}{2023--present}
+\entryplain{Local Crisis and Politics Consortium (CPL), UFABC/UFPR/UFPE}{2022--present}
 \entryplain{Network for Subnational Politics Studies in Latin America (REPSAL)}{2026--present}
 \entryplain{DERN/GSAN Fellows' Network, University of Essex (Membership Team)}{2021--2022}
 
@@ -221,7 +224,7 @@ São Paulo, SP --- Brazil\\[0.3em]
 
 \section{Skills and Languages}
 \cvsubsection{Software}
-R, Stata, SPSS, NVivo, \LaTeX, QGIS.
+R, SPSS, \LaTeX.
 
 \cvsubsection{Software Packages}
 Author of the \textbf{acR} package (\textit{Content Analysis in R}), available on CRAN --- an integrated content analysis pipeline combining LLM-assisted qualitative coding with classical quantitative text analysis. \href{https://ahenriquecp.com/acR/}{ahenriquecp.com/acR}.
