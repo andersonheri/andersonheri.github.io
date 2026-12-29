@@ -3,6 +3,16 @@
 > Entrada mais recente no topo.
 > **Convenção de timestamp**: Todas as datas em cabeçalhos (## YYYY-MM-DD HH:MM) e no campo Data/Hora dos metadados DEVEM incluir hora e minuto no fuso local. Nunca use datas isoladas.
 
+## 2026-12-29 18:17 — Turmas do Pvalooza selecionadas
+
+- **Destaques**: a pedido do autor, o texto do Pvalooza (PT e EN) informa que as turmas da manhã e da noite já foram selecionadas, conforme a lista no site do curso.
+
+**Metadados de Execução**:
+- **Data/Hora**: 2026-12-29 18:17 (Horário Local)
+- **Agente**: Claude / Opus 5.6 / Claude Code
+- **Mensagem do Commit**: "Informa que as turmas do Pvalooza foram selecionadas"
+- **Arquivos afetados**: index.html, en/index.html
+
 ## 2026-12-29 18:15 — Festival Pvalooza nos destaques
 
 - **Destaques**: a pedido do autor, o Festival de Métodos Pvalooza entra em PT e EN como segundo destaque maior, com um print do site do curso. Os dados vêm de `ahenriquecp.com/pvalooza/`.
