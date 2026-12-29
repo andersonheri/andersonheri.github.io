@@ -3,6 +3,16 @@
 > Entrada mais recente no topo.
 > **Convenção de timestamp**: Todas as datas em cabeçalhos (## YYYY-MM-DD HH:MM) e no campo Data/Hora dos metadados DEVEM incluir hora e minuto no fuso local. Nunca use datas isoladas.
 
+## 2026-12-29 18:06 — Abertura em primeira pessoa
+
+- **Abertura**: a pedido do autor, sai "Anderson Henrique estuda..."; o título passa a ser só o nome, seguido da apresentação em primeira pessoa (PT e EN).
+
+**Metadados de Execução**:
+- **Data/Hora**: 2026-12-29 18:06 (Horário Local)
+- **Agente**: Claude / Opus 5.6 / Claude Code
+- **Mensagem do Commit**: "Abertura do site em primeira pessoa"
+- **Arquivos afetados**: index.html, en/index.html, assets/site.css
+
 ## 2026-12-29 18:04 — Design "Frase" adotado no site (PT e EN)
 
 - **Design**: escolhido pelo autor entre três alternativas. A abertura é uma frase sobre os 172 planos de governo que o visitante altera por região e critério; substitui o painel de botões da proposta anterior.
