@@ -3,6 +3,18 @@
 > Entrada mais recente no topo.
 > **Convenção de timestamp**: Todas as datas em cabeçalhos (## YYYY-MM-DD HH:MM) e no campo Data/Hora dos metadados DEVEM incluir hora e minuto no fuso local. Nunca use datas isoladas.
 
+## 2026-12-29 18:09 — Destaque separado da abertura
+
+- **Estrutura**: a pedido do autor, os planos de governo deixam de ser a abertura e viram o primeiro item da seção "Destaque", que pode ser trocada ou receber outros itens. A abertura passa a apresentar o autor, com foto (PT e EN).
+- **Manutenção**: `MANUTENCAO.md` explica como trocar o destaque; o `site.js` funciona sem os planos na página.
+- **Correção**: o botão de tema escuro mostra quando está ligado.
+
+**Metadados de Execução**:
+- **Data/Hora**: 2026-12-29 18:09 (Horário Local)
+- **Agente**: Claude / Opus 5.6 / Claude Code
+- **Mensagem do Commit**: "Separa o destaque da abertura do site"
+- **Arquivos afetados**: index.html, en/index.html, assets/site.css, assets/site.js, MANUTENCAO.md
+
 ## 2026-12-29 18:06 — Abertura em primeira pessoa
 
 - **Abertura**: a pedido do autor, sai "Anderson Henrique estuda..."; o título passa a ser só o nome, seguido da apresentação em primeira pessoa (PT e EN).

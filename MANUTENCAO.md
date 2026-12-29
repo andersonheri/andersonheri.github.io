@@ -45,6 +45,24 @@ python3 -m http.server 8000
 
 Abra <http://localhost:8000> no navegador. Ctrl+C encerra o servidor.
 
+## Trocar o destaque
+
+A seção "Destaque" fica logo abaixo da abertura. Para mudar, troque o `<article>` dentro de `<section class="feature" id="destaque">` no `index.html` e o equivalente em `id="highlight"` no `en/index.html`. O resto da página não depende dele.
+
+```html
+<article>
+  <h3>Título do destaque</h3>
+  <p class="date">Jan 2027</p>
+  <p>Um parágrafo curto.</p>
+  <p class="links"><a href="https://exemplo.org">Ler o artigo</a></p>
+</article>
+```
+
+- Para mostrar mais de um, coloque um `<article>` depois do outro.
+- Imagem é opcional: salve em `assets/` e use `<img src="/assets/arquivo.jpg" alt="Descrição" width="1200" height="800" loading="lazy">` com as medidas reais.
+- Para não ter destaque nenhum, apague a seção inteira e o link "Destaque" do menu.
+- O gráfico dos planos de 2026 é o `<article id="planos">`. Se sair, ele continua no histórico do Git e pode voltar. Não use dois ao mesmo tempo.
+
 ## Regras que evitam quebrar o site
 
 1. **Nunca apagar o arquivo `CNAME`** nem alterar seu conteúdo. Se precisar mudar de domínio, altere no painel `Settings → Pages → Custom domain` e o GitHub reescreve o arquivo.

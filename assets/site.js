@@ -23,6 +23,7 @@
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { open(false); menu.focus(); } });
 
     // Planos de governo: o HTML já traz os 172 pontos, com degrau (data-l) e região (data-r)
+    // O destaque muda com o tempo: sem os planos na página, este trecho não roda
     const dots = $$('.dots i'), region = $('#region'), level = $('#level');
     const draw = () => {
       let n = 0, total = 0;
@@ -35,8 +36,7 @@
       $('#n').textContent = n; $('#total').textContent = total;
       $('#out').textContent = pt ? `${n} de ${total} candidatos ${where} (${pct}%) ${what}.` : `${n} of ${total} candidates ${where} (${pct}%) ${what}.`;
     };
-    region.onchange = level.onchange = draw;
-    draw();
+    if (level) { region.onchange = level.onchange = draw; draw(); }
 
     // Publicações: busca + tipo, com o estado na URL para poder compartilhar
     const q = $('#q'), kinds = $$('.filter .steps button'), groups = $$('.group');
