@@ -3,6 +3,16 @@
 > Entrada mais recente no topo.
 > **Convenção de timestamp**: Todas as datas em cabeçalhos (## YYYY-MM-DD HH:MM) e no campo Data/Hora dos metadados DEVEM incluir hora e minuto no fuso local. Nunca use datas isoladas.
 
+## 2026-12-29 18:20 — Pvalooza na seção de ensino
+
+- **Ensino**: a pedido do autor, o curso Análise de Conteúdo Automatizada em R (Festival de Métodos Pvalooza, 15 a 19 de fevereiro de 2027) entra em PT, EN e na docência dos dois CVs.
+
+**Metadados de Execução**:
+- **Data/Hora**: 2026-12-29 18:20 (Horário Local)
+- **Agente**: Claude / Opus 5.6 / Claude Code
+- **Mensagem do Commit**: "Inclui o Pvalooza na seção de ensino e nos CVs"
+- **Arquivos afetados**: index.html, en/index.html, assets/cv_pt.tex, assets/cv_pt.pdf, assets/cv_en.tex, assets/cv_en.pdf
+
 ## 2026-12-29 18:17 — Turmas do Pvalooza selecionadas
 
 - **Destaques**: a pedido do autor, o texto do Pvalooza (PT e EN) informa que as turmas da manhã e da noite já foram selecionadas, conforme a lista no site do curso.
