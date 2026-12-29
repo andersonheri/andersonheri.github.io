@@ -49,7 +49,7 @@ Abra <http://localhost:8000> no navegador. Ctrl+C encerra o servidor.
 
 A seção "Destaques" fica logo abaixo da abertura: `<section class="feature" id="destaque">` no `index.html` e `id="highlight"` no `en/index.html`. O resto da página não depende dela. Mude sempre nas duas versões.
 
-- **Destaque principal:** o primeiro `<article>`, à esquerda.
+- **Destaques maiores:** os `<article>` soltos, à esquerda; até dois. O segundo usa `class="print"`, com a imagem ao lado do texto: copie o bloco do Pvalooza.
 - **Destaques menores:** os `<article>` dentro de `<div class="more">`, à direita. Coloque do mais recente para o mais antigo; três cabem bem.
 
 Modelo, igual para os dois casos:

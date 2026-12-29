@@ -3,6 +3,17 @@
 > Entrada mais recente no topo.
 > **Convenção de timestamp**: Todas as datas em cabeçalhos (## YYYY-MM-DD HH:MM) e no campo Data/Hora dos metadados DEVEM incluir hora e minuto no fuso local. Nunca use datas isoladas.
 
+## 2026-12-29 18:15 — Festival Pvalooza nos destaques
+
+- **Destaques**: a pedido do autor, o Festival de Métodos Pvalooza entra em PT e EN como segundo destaque maior, com um print do site do curso. Os dados vêm de `ahenriquecp.com/pvalooza/`.
+- **Manutenção**: `MANUTENCAO.md` explica o destaque com imagem.
+
+**Metadados de Execução**:
+- **Data/Hora**: 2026-12-29 18:15 (Horário Local)
+- **Agente**: Claude / Opus 5.6 / Claude Code
+- **Mensagem do Commit**: "Inclui o Festival Pvalooza nos destaques"
+- **Arquivos afetados**: index.html, en/index.html, assets/site.css, assets/pvalooza.webp, MANUTENCAO.md
+
 ## 2026-12-29 18:13 — Design claro com vários destaques
 
 - **Design**: o autor escolheu a opção A (Clara), que substitui a Frase em PT e EN: fundo claro, fonte Instrument Sans e cor concentrada no gráfico. A página 404 acompanha.

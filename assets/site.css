@@ -114,3 +114,8 @@ main>.feature:not(.open)>h2{grid-area:1/1/2/3;position:static}
 @media (max-width:40rem){.open{grid-template-columns:minmax(0,1fr)}.open img{width:12rem}}
 main>section>p{margin:0}
 @media print{.bar,.filter,.skip,.dots{display:none}}
+.print{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:1.5rem 2rem;align-items:center}
+.print img{width:100%;height:auto;border-radius:.5rem}
+.print p{margin:.5rem 0 0}
+@media (min-width:60.01rem){main>.feature:not(.open)>.more{grid-column:2;grid-row:2/span 2}}
+@media (max-width:40rem){.print{grid-template-columns:minmax(0,1fr)}}
